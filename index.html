@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <style>
+        body {
+            background: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .canvas {
+            border: 1px solid #333;
+            background: #000;
+        }
+        .score {
+            font-size: 24px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Snake Game</h1>
+    <div class="score">Score: <span class="score">0</span></div>
+    <canvas class="canvas" width="300" height="300"></canvas>
+
+    <script src="draw.js"></script>
+    <script src="fruit.js"></script>
+    <script src="snake.js"></script>
+</body>
+</html>
